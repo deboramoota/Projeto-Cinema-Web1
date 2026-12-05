@@ -1,68 +1,145 @@
-Cine Verse — Documento de Requisitos Iniciais (DRI)
+DOCUMENTO DE REQUISITOS INICIAIS (DRI)
+
+Cine Verse
+
+⸻
 
 1. Identificação
 
-* Nome da aplicação: Cine Verse
-* Contexto escolhido: Sistema web de seleção e reserva de assentos em cinema.
-* Data de criação: 05/12/2026
-* Data da última atualização: 05/12/2026
+Nome da aplicação: Cine Verse
+
+Contexto escolhido: Sistema web de seleção e reserva de assentos em cinema.
+
+Data de criação: 05/12/2026
+
+Data da última atualização: 05/12/2026
 
 Integrantes da equipe
 
-Débora Ribeiro Mota
+1. Débora Ribeiro Mota
 
 * GitHub: @deboramoota
-* Responsabilidade: Organização do repositório, elaboração do README e implementação JavaScript.
+* Responsabilidade principal: Organização do repositório, elaboração do README e implementação JavaScript.
 
-Lívia Martins de Castro
+2. Lívia Martins de Castro
 
 * GitHub: @liviacasttro
-* Responsabilidade: Elaboração do wireframe e desenvolvimento HTML.
+* Responsabilidade principal: Elaboração do wireframe e desenvolvimento HTML.
 
-Ágatha Mille de Sousa Medeiros
+3. Ágatha Mille de Sousa Medeiros
 
 * GitHub: @Batmilly
-* Responsabilidade: Elaboração do DRI inicial e desenvolvimento CSS.
+* Responsabilidade principal: Elaboração do DRI inicial e desenvolvimento CSS.
 
-José William Bezerra Bonfim Neto
+4. José William Bezerra Bonfim Neto
 
 * GitHub: @williambonfimm
-* Responsabilidade: Planejamento JavaScript, validação e elaboração do relatório de testes.
+* Responsabilidade principal: Planejamento JavaScript, validação e elaboração do relatório de testes.
+
+⸻
 
 2. Descrição da aplicação
 
-O Cine Verse é um sistema web desenvolvido como uma simulação de seleção e reserva de assentos em uma sala de cinema. A aplicação tem como público-alvo pessoas interessadas em escolher seus lugares antes de uma sessão, proporcionando uma experiência simples e intuitiva.
+O Cine Verse é um sistema web de seleção e reserva de assentos em uma sala de cinema, desenvolvido com a finalidade de simular a experiência de escolha de lugares antes de uma sessão. A aplicação tem como público-alvo pessoas interessadas em visualizar e selecionar seus assentos de maneira simples e intuitiva.
 
-Por meio do sistema, o usuário poderá visualizar o mapa de assentos, identificar os lugares disponíveis e ocupados, selecionar e desmarcar assentos e acompanhar um resumo de suas escolhas. A aplicação será utilizada em ambiente web e terá caráter demonstrativo, sem realizar reservas ou pagamentos reais.
+Por meio do sistema, o usuário poderá visualizar um mapa de lugares, identificar os assentos disponíveis e ocupados, selecionar e desmarcar lugares e acompanhar um resumo de suas escolhas. A aplicação será executada em ambiente web e terá caráter demonstrativo, sem realizar pagamentos ou reservas reais.
+
+⸻
 
 3. Requisitos funcionais
 
-ID	Descrição
-RF01	Apresentar um mapa de lugares identificados individualmente.
-RF02	Permitir selecionar e desmarcar lugares disponíveis por meio de cliques.
-RF03	Impedir a seleção de lugares previamente ocupados.
-RF04	Atualizar automaticamente a quantidade de lugares selecionados pelo usuário.
-RF05	Apresentar um resumo contendo os assentos selecionados pelo usuário.
-RF06	Permitir limpar todos os assentos selecionados por meio de um controle na interface.
-RF07	Exibir uma mensagem de confirmação após a conclusão da simulação da reserva.
+Os requisitos funcionais descrevem as funcionalidades e os comportamentos que a aplicação deverá apresentar ao usuário.
+
+RF01 — Apresentação do mapa de lugares
+
+Apresentar um mapa de lugares identificados individualmente.
+
+RF02 — Seleção e desmarcação de lugares
+
+Permitir selecionar e desmarcar lugares disponíveis por meio de cliques.
+
+RF03 — Validação de disponibilidade
+
+Impedir a seleção de lugares previamente ocupados.
+
+RF04 — Contagem de lugares selecionados
+
+Atualizar automaticamente a quantidade de lugares selecionados pelo usuário.
+
+RF05 — Resumo da seleção
+
+Apresentar um resumo contendo os assentos selecionados pelo usuário.
+
+RF06 — Limpeza da seleção
+
+Permitir que o usuário remova todos os assentos selecionados por meio de um controle na interface.
+
+RF07 — Confirmação da seleção
+
+Exibir uma mensagem de confirmação após a conclusão da simulação da reserva.
+
+Observação: os requisitos RF04, RF05, RF06 e RF07 envolvem lógica e interatividade em JavaScript.
+
+⸻
 
 4. Requisitos técnicos
 
-ID	Tecnologia	Requisito
-RT01	HTML	Utilizar tags semânticas para estruturar e organizar a página.
-RT02	CSS	Utilizar Flexbox na construção e organização do mapa de lugares.
-RT03	JavaScript	Implementar toda a lógica de funcionamento e interatividade.
+Os requisitos técnicos estabelecem as tecnologias e condições necessárias para o desenvolvimento da aplicação.
+
+RT01 — HTML semântico
+
+Utilizar HTML semântico para estruturar e organizar os elementos da página.
+
+RT02 — Flexbox
+
+Utilizar Flexbox na construção e organização do mapa de lugares.
+
+RT03 — JavaScript
+
+Implementar a lógica e a interatividade da aplicação utilizando JavaScript.
+
+⸻
 
 5. Decisões iniciais da equipe
 
-Questão	Decisão
-Quantos lugares haverá no mapa?	A quantidade será definida pela equipe durante o planejamento da interface.
-Como serão identificados?	Por letras nas fileiras e números nos assentos.
-Como serão organizados?	Em fileiras, representando a disposição dos lugares de uma sala de cinema.
-Como o usuário identificará os estados dos lugares?	Por cores diferentes para assentos disponíveis, selecionados e ocupados.
-Quais informações serão apresentadas na página?	Mapa de assentos, identificação dos lugares, quantidade selecionada e resumo da escolha.
+Nesta etapa, foram registradas as questões que orientam o planejamento inicial da aplicação.
+
+1. Quantos lugares haverá no mapa?
+
+Decisão: A quantidade de lugares será definida pela equipe durante o planejamento da interface.
+
+2. Como serão identificados?
+
+Decisão: A identificação dos lugares será definida durante a elaboração do wireframe.
+
+3. Como serão organizados?
+
+Decisão: Os lugares serão apresentados em um mapa que represente a disposição dos assentos de uma sala de cinema.
+
+4. Como o usuário identificará os estados dos lugares?
+
+Decisão: Os assentos disponíveis, selecionados e ocupados terão diferenciação visual na interface.
+
+5. Quais informações serão apresentadas na página?
+
+Decisão: Serão apresentados o mapa de lugares, a identificação dos assentos, a quantidade selecionada e o resumo da escolha do usuário.
+
+⸻
 
 6. Histórico de alterações
 
-Data	Alteração realizada	Motivo
-05/12/2026	Criação da primeira versão do DRI.	Registrar a proposta da aplicação, os requisitos funcionais e técnicos e as decisões iniciais da equipe.
+Data: 05/12/2026
+
+Alteração realizada: Criação da primeira versão do Documento de Requisitos Iniciais (DRI) do Cine Verse.
+
+Motivo: Registrar a proposta da aplicação, estabelecer os requisitos funcionais e técnicos e documentar as decisões iniciais da equipe para orientar as próximas etapas de desenvolvimento.
+
+⸻
+
+Cine Verse — IFCE Campus Maranguape
+
+Disciplina: Desenvolvimento WEB I
+
+Professor: Thomaz Maia
+
+Ano: 2026
