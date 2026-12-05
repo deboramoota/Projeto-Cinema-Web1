@@ -128,11 +128,24 @@ Decisão: Serão apresentados o mapa de lugares, a identificação dos assentos,
 
 6. Histórico de alterações
 
-Data: 05/12/2026
+Alteração 01 — 05/12/2026
 
-Alteração realizada: Criação da primeira versão do Documento de Requisitos Iniciais (DRI) do Cine Verse.
+Descrição:
 
-Motivo: Registrar a proposta da aplicação, estabelecer os requisitos funcionais e técnicos e documentar as decisões iniciais da equipe para orientar as próximas etapas de desenvolvimento.
+Desenvolvimento da primeira versão da estilização da interface do Cine Verse utilizando CSS.
+
+Foram realizadas as seguintes atividades:
+
+* Configurações gerais da página;
+* Estilização do cabeçalho;
+* Organização do conteúdo principal;
+* Estilização do painel da sala de cinema;
+* Definição da identidade visual com as cores azul-acinzentado, azul-marinho, dourado e branco;
+* Utilização do Flexbox para organização dos elementos.
+
+Objetivo da alteração:
+
+Estabelecer a identidade visual inicial do projeto, organizar os elementos da interface e proporcionar uma apresentação visual mais agradável e estruturada.
 
 ⸻
 
