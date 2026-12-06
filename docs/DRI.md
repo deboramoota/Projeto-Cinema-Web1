@@ -12,7 +12,7 @@ Contexto escolhido: Sistema web de seleção e reserva de assentos em cinema.
 
 Data de criação: 05/12/2026
 
-Data da última atualização: 05/12/2026
+Data da última atualização: 06/12/2026
 
 Integrantes da equipe
 
@@ -159,6 +159,8 @@ Alterações realizadas:
 * Definição da identidade visual do CineVerse, com uma paleta de cores composta por azul-marinho, azul-acinzentado e dourado.
 * Estilização do cabeçalho, painel da sala, informações da sessão, mapa de assentos, identificação das fileiras e representação da tela do cinema.
 * Aplicação do Flexbox para organização, alinhamento e distribuição dos elementos da interface.
+
+* Nesta versão também foram acrescentadas as informações da sessão, incluindo a data e o horário. Também foi criada a estrutura de 50 assentos, distribuídos em cinco fileiras identificadas pelas letras A, B, C, D e E, utilizando dez botões em cada fileira.
 
 Justificativa:
 
