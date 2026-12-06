@@ -147,6 +147,22 @@ Objetivo da alteração:
 
 Estabelecer a identidade visual inicial do projeto, organizar os elementos da interface e proporcionar uma apresentação visual mais agradável e estruturada.
 
+6. Histórico de alterações
+
+Esta seção apresenta o registro das principais modificações realizadas durante o desenvolvimento do projeto CineVerse, documentando as implementações, suas respectivas datas e as justificativas para cada alteração.
+
+06/12/2026 — Desenvolvimento da estilização da interface (CSS)
+
+Alterações realizadas:
+
+* Implementação da estilização da interface utilizando CSS.
+* Definição da identidade visual do CineVerse, com uma paleta de cores composta por azul-marinho, azul-acinzentado e dourado.
+* Estilização do cabeçalho, painel da sala, informações da sessão, mapa de assentos, identificação das fileiras e representação da tela do cinema.
+* Aplicação do Flexbox para organização, alinhamento e distribuição dos elementos da interface.
+
+Justificativa:
+
+Estabelecer uma identidade visual consistente, aprimorar a organização dos componentes da página e proporcionar uma interface mais intuitiva, funcional e agradável ao usuário.
 ⸻
 
 Cine Verse — IFCE Campus Maranguape
