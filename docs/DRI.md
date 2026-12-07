@@ -165,6 +165,16 @@ Alterações realizadas:
 Justificativa:
 
 Estabelecer uma identidade visual consistente, aprimorar a organização dos componentes da página e proporcionar uma interface mais intuitiva, funcional e agradável ao usuário.
+
+6. Histórico de Alterações
+
+Esta seção apresenta o registro das principais atualizações realizadas durante o desenvolvimento do CineVerse, descrevendo as modificações implementadas e suas respectivas justificativas.
+
+05/12/2026 – Aprimoramento da interface de seleção de assentos
+
+Foi implementada uma legenda visual para identificar os diferentes estados dos assentos: disponíveis, selecionados e ocupados. Além disso, foram realizados ajustes na organização do mapa de assentos e na disposição das informações referentes à sessão.
+
+Justificativa: Melhorar a usabilidade da plataforma, facilitar a identificação dos assentos e proporcionar uma experiência de navegação mais intuitiva, organizada e visualmente consistente.
 ⸻
 
 Cine Verse — IFCE Campus Maranguape
