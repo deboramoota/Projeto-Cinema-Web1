@@ -170,7 +170,7 @@ Estabelecer uma identidade visual consistente, aprimorar a organização dos com
 
 Esta seção apresenta o registro das principais atualizações realizadas durante o desenvolvimento do CineVerse, descrevendo as modificações implementadas e suas respectivas justificativas.
 
-05/12/2026 – Aprimoramento da interface de seleção de assentos
+07/12/2026 – Aprimoramento da interface de seleção de assentos
 
 Foi implementada uma legenda visual para identificar os diferentes estados dos assentos: disponíveis, selecionados e ocupados. Além disso, foram realizados ajustes na organização do mapa de assentos e na disposição das informações referentes à sessão.
 
