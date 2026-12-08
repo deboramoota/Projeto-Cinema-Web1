@@ -1,7 +1,7 @@
-/* ========================================
-   CINEVERSE - ESTILIZAÇÃO PRINCIPAL
-   Versão 3.0
-======================================== */
+/* =====================================
+   CINEVERSE - CSS
+
+===================================== */
 
 /* RESET */
 * {
@@ -44,7 +44,7 @@ main {
     flex: 1;
 }
 
-/* ÁREA DA SALA */
+/* SALA DE CINEMA */
 #sala {
     background-color: #162440;
     padding: 35px 25px;
@@ -60,9 +60,9 @@ main {
 }
 
 .sessao h2 {
-    color: #D4A84F;
     font-family: Georgia, serif;
     font-size: 27px;
+    color: #D4A84F;
     margin-bottom: 12px;
 }
 
@@ -76,8 +76,8 @@ main {
 #assentos {
     display: flex;
     flex-direction: column;
-    gap: 17px;
     align-items: center;
+    gap: 17px;
     margin: 30px auto;
 }
 
@@ -90,7 +90,7 @@ main {
     width: 100%;
 }
 
-/* IDENTIFICAÇÃO DAS FILEIRAS */
+/* LETRAS DAS FILEIRAS */
 .fileira span {
     color: #D4A84F;
     font-size: 14px;
@@ -110,7 +110,7 @@ main {
     transition: all 0.25s ease;
 }
 
-/* EFEITO AO PASSAR O MOUSE */
+/* EFEITO HOVER DOS ASSENTOS */
 .fileira button:hover {
     background-color: #D4A84F;
     border-color: #F0CF83;
@@ -177,16 +177,19 @@ main {
     border-radius: 50%;
 }
 
+/* DISPONÍVEL */
 .disponivel {
     background-color: #60758F;
     border: 1px solid #8193A9;
 }
 
+/* SELECIONADO */
 .selecionado {
     background-color: #D4A84F;
     border: 1px solid #F0CF83;
 }
 
+/* OCUPADO */
 .ocupado {
     background-color: #873F48;
     border: 1px solid #A85B64;
@@ -212,12 +215,14 @@ main {
     transition: all 0.3s ease;
 }
 
+/* EFEITO HOVER DO BOTÃO */
 #salvar:hover {
     background-color: #EBC574;
     transform: translateY(-3px);
     box-shadow: 0 5px 15px rgba(212, 168, 79, 0.3);
 }
 
+/* EFEITO AO CLICAR */
 #salvar:active {
     transform: scale(0.97);
 }
@@ -233,7 +238,7 @@ footer {
 
 footer p {
     color: #AAB6C6;
-    font-size: 13px;
+    font-size: 11px;
 }
 
 /* RESPONSIVIDADE */
@@ -253,16 +258,16 @@ footer p {
     }
 
     .fileira {
-        gap: 5px;
+        gap: 3px;
     }
 
     .fileira button {
-        width: 25px;
-        height: 27px;
+        width: 19px;
+        height: 25px;
     }
 
     .fileira span {
-        width: 13px;
+        width: 12px;
         font-size: 12px;
     }
 
@@ -278,4 +283,14 @@ footer p {
     #tela {
         width: 85%;
     }
+
+    #salvar {
+        padding: 12px 40px;
+    }
+}
+
+/* ACESSIBILIDADE - FOCO DOS BOTÕES */
+button:focus-visible {
+    outline: 3px solid #F0D28A;
+    outline-offset: 3px;
 }
