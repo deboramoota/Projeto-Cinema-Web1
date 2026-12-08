@@ -175,6 +175,17 @@ Esta seção apresenta o registro das principais atualizações realizadas duran
 Foi implementada uma legenda visual para identificar os diferentes estados dos assentos: disponíveis, selecionados e ocupados. Além disso, foram realizados ajustes na organização do mapa de assentos e na disposição das informações referentes à sessão.
 
 Justificativa: Melhorar a usabilidade da plataforma, facilitar a identificação dos assentos e proporcionar uma experiência de navegação mais intuitiva, organizada e visualmente consistente.
+
+6. Histórico de alterações
+
+Esta seção apresenta o registro das principais atualizações realizadas durante o desenvolvimento do CineVerse, documentando as modificações implementadas, suas respectivas finalidades e contribuições para a evolução do projeto.
+
+08/12/2026 — Atualização da estrutura e estilização da interface
+
+Foi realizada uma atualização da estrutura HTML, com a inclusão da legenda de identificação dos assentos, do botão Salvar e do rodapé da página. Também foram desenvolvidos os estilos CSS correspondentes, incluindo efeitos visuais e interativos nos assentos e no botão. Além disso, foram implementados ajustes de responsividade, garantindo uma melhor adaptação da interface a diferentes tamanhos de tela.
+
+Justificativa: Aprimorar a organização visual e a usabilidade do CineVerse, facilitar a identificação dos estados dos assentos e proporcionar uma experiência de navegação mais intuitiva, organizada e adaptável a dispositivos móveis.
+
 ⸻
 
 Cine Verse — IFCE Campus Maranguape
