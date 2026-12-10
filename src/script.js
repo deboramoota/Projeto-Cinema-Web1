@@ -1,7 +1,9 @@
-// Versão 0.2 - Bloqueio dos assentos ocupados
-// RF01 e RF03
+// Versão 0.3 - Seleção e desmarcação dos assentos
+// RF01, RF02 e RF03
 
 const ocupados = ["A3", "A4", "B7", "C5", "C6", "D2", "E8"];
+
+const selecionados = [];
 
 const fileiras = document.querySelectorAll("#assentos .fileira");
 
@@ -27,6 +29,27 @@ fileiras.forEach(function (fileira) {
         } else {
 
             botao.classList.add("disponivel");
+
+            botao.addEventListener("click", function () {
+
+                if (selecionados.includes(identificacao)) {
+
+                    const posicao = selecionados.indexOf(identificacao);
+                    selecionados.splice(posicao, 1);
+
+                    botao.classList.remove("selecionado");
+                    botao.classList.add("disponivel");
+
+                } else {
+
+                    selecionados.push(identificacao);
+
+                    botao.classList.remove("disponivel");
+                    botao.classList.add("selecionado");
+
+                }
+
+            });
 
         }
 
