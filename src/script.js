@@ -1,9 +1,17 @@
-// Versão 0.3 - Seleção e desmarcação dos assentos
-// RF01, RF02 e RF03
+// Versão 0.4 - Contador de assentos
+// RF01, RF02, RF03 e RF04
 
 const ocupados = ["A3", "A4", "B7", "C5", "C6", "D2", "E8"];
 
 const selecionados = [];
+
+const quantidade = document.querySelector("#quantidade");
+
+function atualizarContador() {
+
+    quantidade.textContent = selecionados.length;
+
+}
 
 const fileiras = document.querySelectorAll("#assentos .fileira");
 
@@ -49,6 +57,8 @@ fileiras.forEach(function (fileira) {
 
                 }
 
+                atualizarContador();
+
             });
 
         }
@@ -56,3 +66,5 @@ fileiras.forEach(function (fileira) {
     });
 
 });
+
+atualizarContador();
