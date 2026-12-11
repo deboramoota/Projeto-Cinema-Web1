@@ -1,15 +1,30 @@
-// Versão 0.4 - Contador de assentos
-// RF01, RF02, RF03 e RF04
+// Versão 0.5 - Resumo da seleção
+// RF01, RF02, RF03, RF04 e RF05
 
 const ocupados = ["A3", "A4", "B7", "C5", "C6", "D2", "E8"];
 
 const selecionados = [];
 
 const quantidade = document.querySelector("#quantidade");
+const resumo = document.querySelector("#resumo");
 
 function atualizarContador() {
 
     quantidade.textContent = selecionados.length;
+
+}
+
+function atualizarResumo() {
+
+    if (selecionados.length === 0) {
+
+        resumo.textContent = "Nenhum assento selecionado.";
+
+    } else {
+
+        resumo.textContent = "Assentos: " + selecionados.join(", ");
+
+    }
 
 }
 
@@ -58,6 +73,7 @@ fileiras.forEach(function (fileira) {
                 }
 
                 atualizarContador();
+                atualizarResumo();
 
             });
 
@@ -68,3 +84,4 @@ fileiras.forEach(function (fileira) {
 });
 
 atualizarContador();
+atualizarResumo();
