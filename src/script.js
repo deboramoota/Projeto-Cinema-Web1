@@ -1,3 +1,7 @@
+// RF06 - Limpar seleção
+// Versão 0.6 - Limpar seleção
+// RF01, RF02, RF03, RF04, RF05 e RF06
+
 // Versão 0.5 - Resumo da seleção
 // RF01, RF02, RF03, RF04 e RF05
 
@@ -85,3 +89,24 @@ fileiras.forEach(function (fileira) {
 
 atualizarContador();
 atualizarResumo();
+const limpar = document.querySelector("#limpar");
+
+limpar.addEventListener("click", function () {
+
+    const botoesSelecionados = document.querySelectorAll(
+        "#assentos .selecionado"
+    );
+
+    botoesSelecionados.forEach(function (botao) {
+
+        botao.classList.remove("selecionado");
+        botao.classList.add("disponivel");
+
+    });
+
+    selecionados.length = 0;
+
+    atualizarContador();
+    atualizarResumo();
+
+});
