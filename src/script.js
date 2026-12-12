@@ -1,9 +1,5 @@
-// RF06 - Limpar seleção
-// Versão 0.6 - Limpar seleção
-// RF01, RF02, RF03, RF04, RF05 e RF06
-
-// Versão 0.5 - Resumo da seleção
-// RF01, RF02, RF03, RF04 e RF05
+// Versão 0.7 - Confirmação da reserva
+// RF01, RF02, RF03, RF04, RF05, RF06 e RF07
 
 const ocupados = ["A3", "A4", "B7", "C5", "C6", "D2", "E8"];
 
@@ -108,5 +104,44 @@ limpar.addEventListener("click", function () {
 
     atualizarContador();
     atualizarResumo();
+
+});
+// RF07 - Confirmação da reserva
+
+const salvar = document.querySelector("#salvar");
+
+salvar.addEventListener("click", function () {
+
+    if (selecionados.length === 0) {
+
+        alert("Selecione pelo menos um assento!");
+
+        return;
+
+    }
+
+    const assentosReservados = selecionados.join(", ");
+
+    const botoesSelecionados = document.querySelectorAll(
+        "#assentos .selecionado"
+    );
+
+    botoesSelecionados.forEach(function (botao) {
+
+        ocupados.push(botao.dataset.assento);
+
+        botao.classList.remove("selecionado");
+        botao.classList.add("ocupado");
+
+        botao.disabled = true;
+
+    });
+
+    selecionados.length = 0;
+
+    atualizarContador();
+    atualizarResumo();
+
+    alert("Reserva realizada com sucesso!\nAssentos: " + assentosReservados);
 
 });
