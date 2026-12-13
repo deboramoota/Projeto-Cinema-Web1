@@ -188,7 +188,8 @@ Justificativa: Aprimorar a organização visual e a usabilidade do CineVerse, fa
 
 Versão 3.0 — Identificação dos assentos e legenda
 
-Nesta versão, foram adicionadas identificações individuais para os assentos e classes para representar seus diferentes estados: disponível, selecionado e ocupado.                                                                              Versão 4.0 — Finalização da estrutura HTML
+Nesta versão, foram adicionadas identificações individuais para os assentos e classes para representar seus diferentes estados: disponível, selecionado e ocupado.                                                                          
+Versão 4.0 — Finalização da estrutura HTML
 Nesta versão, foi finalizada a estrutura HTML da página de seleção de assentos do CineVerse. Foi acrescentado o botão de salvar
 
 ⸻
