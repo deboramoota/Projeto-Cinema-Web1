@@ -186,6 +186,11 @@ Foi realizada uma atualização da estrutura HTML, com a inclusão da legenda de
 
 Justificativa: Aprimorar a organização visual e a usabilidade do CineVerse, facilitar a identificação dos estados dos assentos e proporcionar uma experiência de navegação mais intuitiva, organizada e adaptável a dispositivos móveis.
 
+Versão 3.0 — Identificação dos assentos e legenda
+
+Nesta versão, foram adicionadas identificações individuais para os assentos e classes para representar seus diferentes estados: disponível, selecionado e ocupado.                                                                              Versão 4.0 — Finalização da estrutura HTML
+Nesta versão, foi finalizada a estrutura HTML da página de seleção de assentos do CineVerse. Foi acrescentado o botão de salvar
+
 ⸻
 
 Cine Verse — IFCE Campus Maranguape
