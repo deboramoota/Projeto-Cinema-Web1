@@ -192,6 +192,23 @@ Nesta versão, foram adicionadas identificações individuais para os assentos e
 Versão 4.0 — Finalização da estrutura HTML
 Nesta versão, foi finalizada a estrutura HTML da página de seleção de assentos do CineVerse. Foi acrescentado o botão de salvar
 
+Registro da evolução do JavaScript — Cine Verse
+
+Responsável pela implementação: Débora Ribeiro Mota
+Responsável pelo planejamento: José William Bezerra Bonfim Neto
+
+Versão 0.1 — Identificação automática dos assentos (RF01)
+
+Foi implementada a identificação automática dos 50 assentos da sala de cinema, organizados em cinco fileiras de A a E, com dez assentos cada. O JavaScript passou a atribuir uma identificação individual a cada botão, como A1, A2 e B1, utilizando a estrutura HTML existente.
+
+Versão 0.2 — Bloqueio dos assentos ocupados (RF03)
+
+Foi criado um array para armazenar os assentos previamente ocupados. Esses assentos passaram a apresentar a cor cinza e foram desabilitados, impedindo que o usuário os selecionasse. Também foram realizados ajustes no CSS para diferenciar visualmente os estados dos assentos.
+
+Versão 0.3 — Seleção e desmarcação dos assentos (RF02)
+
+Foi implementada a interação com os assentos disponíveis. Ao clicar em um assento, ele passa da cor branca para a dourada, indicando sua seleção. Ao clicar novamente, retorna ao estado disponível. Também foi criado um array para armazenar os assentos selecionados.
+
 ⸻
 
 Cine Verse — IFCE Campus Maranguape
